@@ -1,0 +1,14 @@
+C:\Users\Miguel Angel\C#\operadores\bin\Debug\net10.0\operadores.exe
+C:\Users\Miguel Angel\C#\operadores\bin\Debug\net10.0\operadores.deps.json
+C:\Users\Miguel Angel\C#\operadores\bin\Debug\net10.0\operadores.runtimeconfig.json
+C:\Users\Miguel Angel\C#\operadores\bin\Debug\net10.0\operadores.dll
+C:\Users\Miguel Angel\C#\operadores\bin\Debug\net10.0\operadores.pdb
+C:\Users\Miguel Angel\C#\operadores\obj\Debug\net10.0\operadores.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Miguel Angel\C#\operadores\obj\Debug\net10.0\operadores.AssemblyInfoInputs.cache
+C:\Users\Miguel Angel\C#\operadores\obj\Debug\net10.0\operadores.AssemblyInfo.cs
+C:\Users\Miguel Angel\C#\operadores\obj\Debug\net10.0\operadores.csproj.CoreCompileInputs.cache
+C:\Users\Miguel Angel\C#\operadores\obj\Debug\net10.0\operadores.dll
+C:\Users\Miguel Angel\C#\operadores\obj\Debug\net10.0\refint\operadores.dll
+C:\Users\Miguel Angel\C#\operadores\obj\Debug\net10.0\operadores.pdb
+C:\Users\Miguel Angel\C#\operadores\obj\Debug\net10.0\operadores.genruntimeconfig.cache
+C:\Users\Miguel Angel\C#\operadores\obj\Debug\net10.0\ref\operadores.dll
